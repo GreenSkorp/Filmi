@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Оценка фильма</string>
+    <string name="title_main">Оцените фильм</string>
+    <string name="hint_title">Название фильма</string>
+    <string name="hint_rating">Оценка (1–10)</string>
+    <string name="cb_recommend">Рекомендую</string>
+    <string name="btn_calc">Рассчитать</string>
+    <string name="btn_next">Далее</string>
+    <string name="result_fmt">Фильм «%1$s»: оценка %2$d из 10</string>
+    <string name="err_number">Введите целое число</string>
+    <string name="err_range">Оценка должна быть от 1 до 10</string>
+    <string name="status_default">Подтверждение не получено</string>
+    <string name="status_confirmed">Подтверждено на втором экране</string>
+    <string name="status_cancelled">Подтверждение отменено</string>
+    <string name="title_second">Детали оценки</string>
+    <string name="info_fmt">Название: %1$s\nОценка: %2$d\nРекомендую: %3$s</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="btn_confirm">Подтвердить</string>
+    <string name="btn_back">Назад</string>
+    <string name="cd_image_main">Иллюстрация: киноплёнка</string>
+    <string name="cd_image_second">Значок результата</string>
+</resources>
